@@ -1,1 +1,0 @@
-The Blade-Sand Tribe is a tribe which prides itself on their oral tradition, specifically passing down a type of Artifice with the purpose of land traversal. The devices while similar to a car or skateboard are rudimentary, mimicking the movement of a clam to move around, these shell-boards are simple to make,
