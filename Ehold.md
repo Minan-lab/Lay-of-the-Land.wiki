@@ -6,7 +6,7 @@ Ceadeus the same, though many whirlpools get stirred with the Ceadeus' horn stub
 
 A desert locale in the continent of [[Gondre]] split up into 3 tribes:
 
-## [[Blade-sand Tribe]] 
+## [[Blade-Sand Tribe]] 
 
 The tribe of the vast arid expanse of Ehold, priding themselves on reliable acts of artifice able to get them across the sand without being impeded by the local hostile creatures, such as the Balahara and Seregios.
 ## [[Scale-Shore Tribe]]
